@@ -280,3 +280,4 @@ If you work on distributed systems, payment infra, or AI-native dev tooling — 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4d8,50:0077b6,100:0d1117&height=100&section=footer" width="100%"/>
 
 </div>
+
