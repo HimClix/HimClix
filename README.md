@@ -1,8 +1,5 @@
 <div align="center">
-
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:023e8a,80:0077b6,100:00b4d8&height=220&section=header&text=Himanshu%20Asati&fontSize=62&fontColor=ffffff&fontAlignY=40&desc=SDE%20II%20%40%20Razorpay%20%7C%20Ex-Jio%20%7C%20Golang%20%7C%20Distributed%20Systems%20%7C%20Fintech&descAlignY=60&descSize=15&animation=twinkling" width="100%"/>
-
 </div>
 
 <div align="center">
@@ -108,11 +105,9 @@ me := Engineer{
 ## 📊 GitHub Stats
 
 <div align="center">
-
 <img height="175em" src="https://github-readme-stats.vercel.app/api?username=HimClix&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00b4d8&icon_color=00b4d8&text_color=c9d1d9&rank_icon=github"/>
 &nbsp;&nbsp;
 <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HimClix&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00b4d8&text_color=c9d1d9"/>
-
 </div>
 
 <div align="center">
@@ -277,8 +272,6 @@ If you work on distributed systems, payment infra, or AI-native dev tooling — 
 <br/>
 
 <div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4d8,50:0077b6,100:0d1117&height=100&section=footer" width="100%"/>
-
 </div>
 
